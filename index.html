@@ -17,23 +17,41 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JUAN BELLO 947 | Portal Oficial & Comunidad</title>
     <!-- ============ SEO / GOOGLE ============ -->
-    <meta name="description" content="Portal oficial de Juan Bello 947. Creative designer y modelo. Acceso directo a mi Blog Personal, OnlyFans, Instagram, X (Twitter) y directorio de canales.">
-    <meta name="keywords" content="Juan Bello, Juan Bello 947, Blog Personal, OnlyFans, Telegram, Creative Designer">
-    <meta name="author" content="JUAN BELLO 947">
-    <meta name="robots" content="index, follow">
-    <meta name="rating" content="adult">
-    <meta name="rating" content="RTA-5042-1996-1400-1577-RTA">
-
-    <!-- Open Graph (Facebook / WhatsApp / Telegram) -->
+    <meta name="description" content="Portal oficial de Juan Bello 947: blog personal, diseño creativo, redes sociales y directorio de canales y comunidades de Telegram. Encuentra aquí sus proyectos y enlaces oficiales.">
+    <meta name="author" content="Juan Bello 947">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#0d0d12">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="JUAN BELLO 947 | Portal Oficial">
-    <meta property="og:description" content="Descubre lo inesperado con Juan Bello. Contenido atrevido, directo y acceso VIP a todas mis redes.">
-    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="Juan Bello 947">
+    <meta property="og:title" content="Juan Bello 947 | Portal oficial y comunidades">
+    <meta property="og:description" content="Conecta con Juan Bello 947: blog personal, redes sociales, proyectos y directorio de canales y comunidades.">
+    <meta property="og:locale" content="es_DO">
+    <meta property="og:image" content="https://raw.githubusercontent.com/Juanbello947OficialWeb/juan-bello-947/main/logo.png.jpg">
+    <meta property="og:image:alt" content="Identidad visual de Juan Bello 947">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Juan Bello 947 | Portal oficial y comunidades">
+    <meta name="twitter:description" content="Blog personal, redes sociales, proyectos y directorio de comunidades de Juan Bello 947.">
+    <meta name="twitter:image" content="https://raw.githubusercontent.com/Juanbello947OficialWeb/juan-bello-947/main/logo.png.jpg">
+    <meta name="twitter:image:alt" content="Identidad visual de Juan Bello 947">
 
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="JUAN BELLO 947 | Portal Oficial">
-    <meta name="twitter:description" content="Creative designer and model. Descubre lo inesperado con Juan Bello.">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Juan Bello 947",
+      "description": "Portal personal, redes sociales y directorio de canales y comunidades de Juan Bello 947.",
+      "inLanguage": "es",
+      "publisher": {
+        "@type": "Person",
+        "name": "Juan Bello 947",
+        "sameAs": [
+          "https://x.com/Juanbello947",
+          "https://www.instagram.com/juanswagge_official",
+          "https://t.me/Juanbell947"
+        ]
+      }
+    }
+    </script>
 
     <!-- ============ ONESIGNAL PUSH NOTIFICATIONS ============ -->
     <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
@@ -62,6 +80,9 @@
       });
     </script>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
@@ -81,7 +102,14 @@
             --transicion: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
-        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid #ffffff; outline-offset: 3px; }
+        .skip-link { position: absolute; left: 12px; top: -60px; z-index: 1000; padding: 10px 14px; background: #ffffff; color: #0d0d12; border-radius: 6px; font-weight: 700; }
+        .skip-link:focus { top: 12px; }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+        }
         body {
             font-family: var(--fuente); background-color: var(--bg-principal); color: var(--texto-blanco);
             line-height: 1.6; overflow-x: hidden;
@@ -110,12 +138,8 @@
         
         .header-acciones { display: flex; align-items: center; gap: 10px; }
         .btn-acceso-nav { padding: 8px 16px; border-radius: 6px; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; cursor: pointer; transition: var(--transicion); }
-        .btn-login-nav { color: var(--texto-blanco); background: rgba(255,255,255,0.05); border: 1px solid rgba(255, 255, 255, 0.15); }
-        .btn-login-nav:hover { background: rgba(255,255,255,0.1); }
-        .btn-registro-nav { background: var(--texto-blanco); color: var(--bg-principal); border: none; }
+        .btn-registro-nav { display: inline-flex; align-items: center; gap: 8px; background: var(--texto-blanco); color: var(--bg-principal); border: none; text-decoration: none; }
         .btn-registro-nav:hover { background: #e0e0e0; }
-
-        .user-logged-pastilla { display: none; align-items: center; gap: 8px; background: linear-gradient(135deg, #e0245e 0%, #b01542 100%); padding: 8px 18px; border-radius: 50px; border: none; color: white; text-decoration: none; font-weight: 700; font-size: 0.8rem; cursor: pointer; box-shadow: 0 4px 12px rgba(224, 36, 94, 0.3); }
 
         /* HERO */
         .hero { padding: 30px 0 20px; text-align: center; }
@@ -131,19 +155,7 @@
         .hero-descripcion { font-size: 0.88rem; color: var(--texto-mutado); max-width: 620px; margin: 0 auto 25px; line-height: 1.5; }
         
         /* FORMULARIOS Y CAJA DE ÉXITO */
-        .seccion-formularios { display: none; width: 100%; max-width: 440px; margin: 0 auto 25px; }
-        .contenedor-form { background-color: var(--bg-tarjeta); border: 1.5px solid var(--borde); border-radius: 16px; padding: 25px; }
-        .form-titulo { font-size: 1.2rem; font-weight: 900; text-transform: uppercase; margin-bottom: 15px; }
-        .form-titulo span { color: var(--primario); }
-        .grupo-input { position: relative; margin-bottom: 12px; }
-        .grupo-input i { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--texto-mutado); font-size: 0.9rem; }
-        .input-auth { width: 100%; padding: 12px 14px 12px 40px; background: #0d0d12; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 8px; color: #fff; font-family: var(--fuente); font-size: 0.88rem; outline: none; }
-        .input-auth:focus { border-color: var(--primario); }
-        .form-btn { width: 100%; margin-top: 5px; }
 
-        .caja-exito-final { display: none; background: rgba(21, 21, 30, 0.95); border: 2px solid var(--primario); border-radius: 16px; padding: 35px 25px; width: 100%; max-width: 440px; margin: 0 auto 25px; box-shadow: 0 0 30px rgba(224, 36, 94, 0.2); }
-        .icono-exito { color: var(--exito); font-size: 2rem; margin-bottom: 15px; }
-        .titulo-exito { color: var(--exito); font-size: 1.15rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; }
 
         /* ESTILOS FORMSPREE */
         [data-fs-success] { display: none; color: var(--exito); font-size: 0.85rem; font-weight: 700; margin-bottom: 10px; }
@@ -205,29 +217,28 @@
     </style>
 </head>
 <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
 
     <!-- HEADER -->
     <header>
         <div class="contenedor">
             <a href="#" class="brand">
                 <div class="brand-logo-avatar">
-                    <img src="logo.png.jpg" alt="Juan Bello 947">
+                    <img src="logo.png.jpg" alt="Juan Bello 947" width="100" height="100" decoding="async" loading="lazy">
                 </div>
                 <div class="brand-nombre">JUAN BELLO <span>947</span></div>
             </a>
             
-            <div class="header-acciones" id="accionesInvitado">
-                <button onclick="alternarFormulario('login')" class="btn-acceso-nav btn-login-nav"><i class="fas fa-sign-in-alt"></i> Login</button>
-                <button onclick="alternarFormulario('registro')" class="btn-acceso-nav btn-registro-nav"><i class="fas fa-user-plus"></i> Registrarse</button>
+            <div class="header-acciones">
+                <a href="https://t.me/ConactJuanbello947_bot" target="_blank" rel="noopener noreferrer" class="btn-acceso-nav btn-registro-nav">
+                    <i class="fas fa-paper-plane" aria-hidden="true"></i> Contactar
+                </a>
             </div>
-
-            <button class="user-logged-pastilla" id="pastillaSesion" onclick="cerrarSesion()">
-                <i class="fas fa-user"></i> <span id="pastillaNombre">@juanbello947</span>
-            </button>
         </div>
     </header>
 
     <!-- HERO PRINCIPAL -->
+    <main id="contenido">
     <section class="hero">
         <div class="contenedor">
             <div class="hero-banner">
@@ -241,46 +252,7 @@
                 
                 <p class="hero-descripcion">Creative designer and model. Sensualidad, estilo y diversión. Interrelación directa y acceso VIP. Descubre lo inesperado y mantente al tanto de todos mis proyectos y comunidades.</p>
                 
-                <!-- FORMULARIOS -->
-                <div class="seccion-formularios" id="zonaFormularios">
-                    <div class="contenedor-form" id="cajaLogin" style="display: none;">
-                        <h3 class="form-titulo">Iniciar <span>Sesión</span></h3>
-                        <form onsubmit="ejecutarAccion(event, 'login')">
-                            <div class="grupo-input">
-                                <i class="fas fa-user"></i>
-                                <input type="text" id="loginUser" class="input-auth" placeholder="Tu Usuario / Apodo" required>
-                            </div>
-                            <div class="grupo-input">
-                                <i class="fas fa-lock"></i>
-                                <input type="password" class="input-auth" placeholder="Contraseña" required>
-                            </div>
-                            <button type="submit" class="btn btn-primario form-btn">Entrar al Portal</button>
-                        </form>
-                    </div>
-
-                    <div class="contenedor-form" id="cajaRegistro" style="display: none;">
-                        <h3 class="form-titulo">Crear <span>Cuenta</span></h3>
-                        <form onsubmit="ejecutarAccion(event, 'registro')">
-                            <div class="grupo-input">
-                                <i class="fas fa-user"></i>
-                                <input type="text" id="regUser" class="input-auth" placeholder="Elige tu Apodo" required>
-                            </div>
-                            <div class="grupo-input">
-                                <i class="fas fa-lock"></i>
-                                <input type="password" class="input-auth" placeholder="Contraseña" required>
-                            </div>
-                            <button type="submit" class="btn btn-primario form-btn">Completar Registro</button>
-                        </form>
-                    </div>
-                </div>
-
-                <!-- PANTALLA ÉXITO -->
-                <div class="caja-exito-final" id="pantallaExito">
-                    <div class="icono-exito"><i class="fas fa-check-circle"></i></div>
-                    <div class="titulo-exito">¡REGISTRO EXITOSO!</div>
-                    <p style="color: var(--texto-mutado); font-size: 0.78rem; margin-bottom: 18px;">Te has registrado correctamente como <br><strong id="nombreUsuarioCreado" style="color:#fff;">@juanbello947</strong>.</p>
-                    <button onclick="confirmarIngresoFinal()" class="btn btn-primario" style="width:100%; font-size:0.7rem; padding:12px;">ACCEDER A CONTENIDO VIP</button>
-                </div>
+                <!-- El registro de cuentas se habilitará cuando exista un sistema de autenticación real. -->
 
                 <!-- FORMULARIO CAPTURA FORMSPREE -->
                 <div style="width: 100%; max-width: 480px; margin: 0 auto 30px;">
@@ -303,28 +275,28 @@
 
                 <!-- BOTONES REDES SOCIALES (AQUÍ ESTÁ EL BOTÓN DE TELEGRAM ADICIONAL) -->
                 <div class="hero-botones">
-                    <a href="https://t.me/Juanbell947" target="_blank" class="btn btn-primario">
+                    <a href="https://t.me/Juanbell947" target="_blank" rel="noopener noreferrer" class="btn btn-primario">
                         <i class="fab fa-telegram-plane"></i> Blog Personal Telegram
                     </a>
 
                     <!-- BOTÓN DE TELEGRAM AGREGADO -->
-                    <a href="https://t.me/WEBOFICIALTELEGRAM" target="_blank" class="btn btn-secundario">
+                    <a href="https://t.me/WEBOFICIALTELEGRAM" target="_blank" rel="noopener noreferrer" class="btn btn-secundario">
                         <i class="fab fa-telegram-plane"></i> CANAL WEB DE LA COMUNIDAD 🌎
                     </a>
                     
-                    <a href="https://onlyfans.com/juanbello947" target="_blank" class="btn btn-primario" style="background: linear-gradient(135deg, #00aff0 0%, #0088cc 100%);">
+                    <a href="https://onlyfans.com/juanbello947" target="_blank" rel="noopener noreferrer" class="btn btn-primario" style="background: linear-gradient(135deg, #00aff0 0%, #0088cc 100%);">
                         <i class="fas fa-heart"></i> OnlyFans Premium
                     </a>
 
-                    <a href="https://www.instagram.com/juanswagge_official" target="_blank" class="btn btn-outline" style="border-color: #e1306c;">
+                    <a href="https://www.instagram.com/juanswagge_official" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="border-color: #e1306c;">
                         <i class="fab fa-instagram" style="color: #e1306c;"></i> Instagram
                     </a>
 
-                    <a href="https://x.com/Juanbello947" target="_blank" class="btn btn-outline" style="border-color: #ffffff;">
+                    <a href="https://x.com/Juanbello947" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="border-color: #ffffff;">
                         <i class="fab fa-x-twitter" style="color: #ffffff;"></i> Twitter / X
                     </a>
 
-                    <a href="http://link.me/juanbello947" target="_blank" class="btn btn-outline">
+                    <a href="http://link.me/juanbello947" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
                         <i class="fas fa-link"></i> Link.me
                     </a>
                 </div>
@@ -332,23 +304,23 @@
         </div>
     </section>
 
-    <!-- ESTADÍSTICAS -->
-    <section class="contenedor">
+    <!-- ACCESOS PRINCIPALES: no se muestran cifras sin medición verificable -->
+    <section class="contenedor" aria-label="Secciones principales">
         <div class="stats-grid">
             <div class="stat-card">
-                <i class="fas fa-eye"></i>
-                <div class="stat-numero">94.7K</div>
-                <div class="stat-label">Visitas Totales</div>
+                <i class="fab fa-telegram-plane" aria-hidden="true"></i>
+                <div class="stat-numero">Blog</div>
+                <div class="stat-label">Contenido personal</div>
             </div>
             <div class="stat-card">
-                <i class="fas fa-user-check"></i>
-                <div class="stat-numero" id="numMiembros">9,470</div>
-                <div class="stat-label">Seguidores Registrados</div>
+                <i class="fas fa-users" aria-hidden="true"></i>
+                <div class="stat-numero">Directorio</div>
+                <div class="stat-label">Canales y comunidades</div>
             </div>
             <div class="stat-card">
-                <i class="fas fa-star"></i>
-                <div class="stat-numero">100%</div>
-                <div class="stat-label">Verificado</div>
+                <i class="fas fa-share-alt" aria-hidden="true"></i>
+                <div class="stat-numero">Redes</div>
+                <div class="stat-label">Perfiles y proyectos</div>
             </div>
         </div>
     </section>
@@ -360,10 +332,11 @@
             <p class="buscador-subtitulo">Busca o navega por los enlaces verificados de mi red.</p>
             
             <div class="buscador-contenedor">
-                <div class="buscador-input-wrapper">
-                    <i class="fas fa-search"></i>
-                    <input type="text" id="inputBuscar" class="buscador-control" placeholder="Escribe para buscar un canal o grupo..." oninput="filtrarCanales()">
+                <div class="buscador-input-wrapper" role="search">
+                    <i class="fas fa-search" aria-hidden="true"></i>
+                    <input type="search" id="inputBuscar" class="buscador-control" placeholder="Busca por nombre, categoría o red..." aria-label="Buscar canales, grupos y redes" aria-controls="listaCanales" oninput="filtrarCanales()">
                 </div>
+                <p id="estadoBusqueda" class="buscador-subtitulo" role="status" aria-live="polite"></p>
             </div>
 
             <!-- UN SOLO CONTENEDOR PRINCIPAL PARA TODOS LOS CANALES -->
@@ -375,7 +348,7 @@
                         <div><span class="canal-nombre-texto">Juan Bello 🇩🇴💎 Blog Personal</span></div>
                     </div>
                     <span class="canal-categoria-tag">CANAL OFICIAL</span>
-                    <a href="https://t.me/Juanbell947" target="_blank" class="btn-unirse-mini">Unirse</a>
+                    <a href="https://t.me/Juanbell947" target="_blank" rel="noopener noreferrer" class="btn-unirse-mini">Unirse</a>
                 </div>
 
                 <div class="canal-fila">
@@ -384,7 +357,7 @@
                         <div><span class="canal-nombre-texto">OnlyFans</span></div>
                     </div>
                     <span class="canal-categoria-tag" style="background: rgba(0,175,240,0.2); color: #00aff0;">onlyfans</span>
-                    <a href="https://onlyfans.com/juanbello947" target="_blank" class="btn-unirse-mini">Acceder</a>
+                    <a href="https://onlyfans.com/juanbello947" target="_blank" rel="noopener noreferrer" class="btn-unirse-mini">Acceder</a>
                 </div>
 
                 <div class="canal-fila">
@@ -393,7 +366,7 @@
                         <div><span class="canal-nombre-texto">Instagram Oficial</span></div>
                     </div>
                     <span class="canal-categoria-tag">REDES SOCIAL</span>
-                    <a href="https://www.instagram.com/juanswagge_official" target="_blank" class="btn-unirse-mini">FOLLOW</a>
+                    <a href="https://www.instagram.com/juanswagge_official" target="_blank" rel="noopener noreferrer" class="btn-unirse-mini">FOLLOW</a>
                 </div>
 
                 <div class="canal-fila">
@@ -402,7 +375,7 @@
                         <div><span class="canal-nombre-texto">X / Twitter Oficial</span></div>
                     </div>
                     <span class="canal-categoria-tag">TWITTER / X</span>
-                    <a href="https://x.com/Juanbello947" target="_blank" class="btn-unirse-mini">FOLLOW</a>
+                    <a href="https://x.com/Juanbello947" target="_blank" rel="noopener noreferrer" class="btn-unirse-mini">FOLLOW</a>
                 </div>
 
                 <div class="canal-fila">
@@ -411,7 +384,7 @@
                         <div><span class="canal-nombre-texto">🔥EL CALENTON🔥</span></div>
                     </div>
                     <span class="canal-categoria-tag">GRUPO OFICIAL</span>
-                    <a href="https://t.me/+DycjV5TYWRQzYTcx" target="_blank" class="btn-unirse-mini">Unirse</a>
+                    <a href="https://t.me/+DycjV5TYWRQzYTcx" target="_blank" rel="noopener noreferrer" class="btn-unirse-mini">Unirse</a>
                 </div>
 
                 <div class="canal-fila">
@@ -420,7 +393,7 @@
                         <div><span class="canal-nombre-texto">LOS MACHETEROS POR EL MUNDO!!!! ⚔️⚔️⚔️</span></div>
                     </div>
                     <span class="canal-categoria-tag">GRUPO OFICIAL</span>
-                    <a href="https://t.me/+bCyZE7lek6gxM2Vh" target="_blank" class="btn-unirse-mini">Unirse</a>
+                    <a href="https://t.me/+bCyZE7lek6gxM2Vh" target="_blank" rel="noopener noreferrer" class="btn-unirse-mini">Unirse</a>
                 </div>
 
                 <div class="canal-fila">
@@ -429,7 +402,7 @@
                         <div><span class="canal-nombre-texto">DOMINICAN OF - BACKUP 1'</span></div>
                     </div>
                     <span class="canal-categoria-tag">GRUPO OFICIAL</span>
-                    <a href="https://t.me/DominicanOFBackup" target="_blank" class="btn-unirse-mini">Unirse</a>
+                    <a href="https://t.me/DominicanOFBackup" target="_blank" rel="noopener noreferrer" class="btn-unirse-mini">Unirse</a>
                 </div>
 
                 <div class="canal-fila">
@@ -438,7 +411,7 @@
                         <div><span class="canal-nombre-texto">DOMINICAN OF 2'</span></div>
                     </div>
                     <span class="canal-categoria-tag">GRUPO OFICIAL</span>
-                    <a href="https://t.me/DominicanOF16" target="_blank" class="btn-unirse-mini">Unirse</a>
+                    <a href="https://t.me/DominicanOF16" target="_blank" rel="noopener noreferrer" class="btn-unirse-mini">Unirse</a>
                 </div>
 
                 <div class="canal-fila">
@@ -447,7 +420,7 @@
                         <div><span class="canal-nombre-texto">Aᴍɪsᴛᴀᴅᴇs Sɪɴ Fʀᴏɴᴛᴇʀᴀs 🌼</span></div>
                     </div>
                     <span class="canal-categoria-tag">GRUPO OFICIAL</span>
-                    <a href="https://t.me/+PWV4ipNrb3U5MmRh" target="_blank" class="btn-unirse-mini">Unirse</a>
+                    <a href="https://t.me/+PWV4ipNrb3U5MmRh" target="_blank" rel="noopener noreferrer" class="btn-unirse-mini">Unirse</a>
                 </div>
 
                 <div class="canal-fila">
@@ -456,7 +429,7 @@
                         <div><span class="canal-nombre-texto">Noticias RD, Chat Mundial, Videos Virales & Chercha RD</span></div>
                     </div>
                     <span class="canal-categoria-tag">GRUPO OFICIAL</span>
-                    <a href="https://t.me/chatviralrd" target="_blank" class="btn-unirse-mini">Unirse</a>
+                    <a href="https://t.me/chatviralrd" target="_blank" rel="noopener noreferrer" class="btn-unirse-mini">Unirse</a>
                 </div>
 
                 <div class="canal-fila">
@@ -465,7 +438,7 @@
                         <div><span class="canal-nombre-texto">Ęł Ɗə§mąɗrə😈2.0</span></div>
                     </div>
                     <span class="canal-categoria-tag">GRUPO OFICIAL</span>
-                    <a href="https://t.me/+-NrSU5KCQZliOWFh" target="_blank" class="btn-unirse-mini">Unirse</a>
+                    <a href="https://t.me/+-NrSU5KCQZliOWFh" target="_blank" rel="noopener noreferrer" class="btn-unirse-mini">Unirse</a>
                 </div>
 
                 <!-- ========================================================
@@ -478,7 +451,7 @@
                              <div><span class="canal-nombre-texto">NOMBRE DE TU CANAL NUEVO</span></div>
                          </div>
                          <span class="canal-categoria-tag">GRUPO OFICIAL</span>
-                         <a href="https://t.me/TU_LINK" target="_blank" class="btn-unirse-mini">Unirse</a>
+                         <a href="https://t.me/TU_LINK" target="_blank" rel="noopener noreferrer" class="btn-unirse-mini">Unirse</a>
                      </div>
                 ======================================================== -->
 
@@ -488,7 +461,7 @@
                         <div><span class="canal-nombre-texto">AMAURIS HOT @🇩🇴🔥</span></div>
                     </div>
                     <span class="canal-categoria-tag" style="background: rgba(39, 174, 96, 0.2); color: #27ae60;">PROMO</span>
-                    <a href="https://t.me/+pd0GIuw9hTEwMDBh" target="_blank" class="btn-unirse-mini">UNIRSE</a>
+                    <a href="https://t.me/+pd0GIuw9hTEwMDBh" target="_blank" rel="noopener noreferrer" class="btn-unirse-mini">UNIRSE</a>
                 </div>
 
               <div class="canal-fila">
@@ -497,10 +470,11 @@
                         <div><span class="canal-nombre-texto">Anúnciate / Colaboraciones</span></div>
                     </div>
                     <span class="canal-categoria-tag" style="background: rgba(39, 174, 96, 0.2); color: #27ae60;">PROMO</span>
-                    <a href="https://t.me/ConactJuanbello947_bot" target="_blank" class="btn-unirse-mini">Contactar</a>
+                    <a href="https://t.me/ConactJuanbello947_bot" target="_blank" rel="noopener noreferrer" class="btn-unirse-mini">Contactar</a>
                 </div>
 
             </div>
+            <p id="sinResultados" class="buscador-subtitulo" role="status" hidden>No encontramos resultados. Prueba con otro nombre o categoría.</p>
 
             <!-- RESPALDOS RÁPIDOS -->
             <section class="respaldos">
@@ -518,7 +492,7 @@
                                 <div class="respaldo-status"><span class="punto"></span> Juanbello947</div>
                             </div>
                         </div>
-                        <a href="https://t.me/Juanbell947" target="_blank" class="btn btn-secundario" style="font-size:0.65rem; padding:6px 14px;">Canal</a>
+                        <a href="https://t.me/Juanbell947" target="_blank" rel="noopener noreferrer" class="btn btn-secundario" style="font-size:0.65rem; padding:6px 14px;">Canal</a>
                     </div>
 
                     <div class="respaldo-item" style="border-color: rgba(224, 36, 94, 0.2);">
@@ -529,7 +503,7 @@
                                 <div class="respaldo-status" style="color: #e0245e;"><span class="punto" style="background-color: #e0245e;"></span> Suscríbete</div>
                             </div>
                         </div>
-                        <a href="https://onlyfans.com/juanbello947" target="_blank" class="btn btn-primario" style="font-size:0.65rem; padding:6px 14px;">ENTRAR</a>
+                        <a href="https://onlyfans.com/juanbello947" target="_blank" rel="noopener noreferrer" class="btn btn-primario" style="font-size:0.65rem; padding:6px 14px;">ENTRAR</a>
                     </div>
 
                     <div class="respaldo-item" style="border-color: rgba(255, 255, 255, 0.1);">
@@ -540,13 +514,15 @@
                                 <div class="respaldo-status"><span class="punto"></span> Online</div>
                             </div>
                         </div>
-                        <a href="https://x.com/Juanbello947" target="_blank" class="btn btn-outline" style="font-size:0.65rem; padding:6px 14px;">VER</a>
+                        <a href="https://x.com/Juanbello947" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="font-size:0.65rem; padding:6px 14px;">VER</a>
                     </div>
                 </div>
             </section>
 
         </div>
     </section>
+
+    </main>
 
     <!-- PIE DE PÁGINA -->
     <footer>
@@ -558,7 +534,7 @@
         <p style="font-size: 0.8rem; color: rgba(255,255,255,0.2); margin-top: 10px;">Esta Web Esta Verificada Con Los Terminos.</p>
     </footer>
 
-    <a href="https://t.me/Juanbell947" target="_blank" class="telegram-flotante"><i class="fab fa-telegram-plane"></i></a>
+    <a href="https://t.me/Juanbell947" target="_blank" rel="noopener noreferrer" class="telegram-flotante"><i class="fab fa-telegram-plane"></i></a>
 
     <!-- SCRIPT FORMSPREE -->
     <script>
@@ -569,61 +545,25 @@
 
     <!-- SCRIPTS INTERACTIVOS -->
     <script>
-        let usuarioActual = "";
-
-        function alternarFormulario(tipo) {
-            const zona = document.getElementById('zonaFormularios');
-            const cajaLogin = document.getElementById('cajaLogin');
-            const cajaRegistro = document.getElementById('cajaRegistro');
-            document.getElementById('pantallaExito').style.display = 'none';
-
-            if (tipo === 'login') {
-                zona.style.display = 'block';
-                cajaLogin.style.display = 'block';
-                cajaRegistro.style.display = 'none';
-            } else {
-                zona.style.display = 'block';
-                cajaRegistro.style.display = 'block';
-                cajaLogin.style.display = 'none';
-            }
-            zona.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        }
-
-        function ejecutarAccion(event, tipo) {
-            event.preventDefault();
-            const apodo = tipo === 'login' ? document.getElementById('loginUser').value : document.getElementById('regUser').value;
-            usuarioActual = apodo.startsWith('@') ? apodo : '@' + apodo;
-
-            document.getElementById('zonaFormularios').style.display = 'none';
-            document.getElementById('nombreUsuarioCreado').innerText = usuarioActual;
-            document.getElementById('pantallaExito').style.display = 'block';
-        }
-
-        function confirmarIngresoFinal() {
-            document.getElementById('pantallaExito').style.display = 'none';
-            document.getElementById('accionesInvitado').style.display = 'none';
-            
-            const pastilla = document.getElementById('pastillaSesion');
-            pastilla.style.display = 'flex';
-            document.getElementById('pastillaNombre').innerText = usuarioActual;
-
-            document.getElementById('numMiembros').innerText = "9,471";
-        }
-
-        function cerrarSesion() {
-            document.getElementById('pastillaSesion').style.display = 'none';
-            document.getElementById('accionesInvitado').style.display = 'flex';
-            document.getElementById('numMiembros').innerText = "9,470";
-            usuarioActual = "";
-        }
-
         function filtrarCanales() {
-            const query = document.getElementById('inputBuscar').value.toLowerCase();
+            const campo = document.getElementById('inputBuscar');
+            const query = campo.value.trim().toLocaleLowerCase('es');
             const filas = document.querySelectorAll('#listaCanales .canal-fila');
+            const sinResultados = document.getElementById('sinResultados');
+            const estado = document.getElementById('estadoBusqueda');
+            let visibles = 0;
+
             filas.forEach(fila => {
-                const texto = fila.querySelector('.canal-nombre-texto').innerText.toLowerCase();
-                fila.style.display = texto.includes(query) ? 'flex' : 'none';
+                const texto = fila.textContent.toLocaleLowerCase('es');
+                const coincide = texto.includes(query);
+                fila.hidden = !coincide;
+                if (coincide) visibles += 1;
             });
+
+            sinResultados.hidden = visibles !== 0;
+            estado.textContent = query
+                ? visibles + (visibles === 1 ? ' resultado encontrado.' : ' resultados encontrados.')
+                : '';
         }
     </script>
 </body>
