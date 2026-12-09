@@ -19,6 +19,9 @@
     <!-- ============ SEO / GOOGLE ============ -->
     <meta name="description" content="Portal oficial de Juan Bello 947: blog personal, diseño creativo, redes sociales y directorio de canales y comunidades de Telegram. Encuentra aquí sus proyectos y enlaces oficiales.">
     <meta name="author" content="Juan Bello 947">
+    <link rel="canonical" href="https://juanbello947.pages.dev/">
+    <link rel="icon" href="/logo.png.jpg" type="image/jpeg">
+    <meta name="color-scheme" content="dark">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="theme-color" content="#0d0d12">
     <meta property="og:type" content="website">
@@ -40,6 +43,7 @@
       "@type": "WebSite",
       "name": "Juan Bello 947",
       "description": "Portal personal, redes sociales y directorio de canales y comunidades de Juan Bello 947.",
+      "url": "https://juanbello947.pages.dev/",
       "inLanguage": "es",
       "publisher": {
         "@type": "Person",
@@ -246,7 +250,7 @@
                     <img src="logo.png.jpg" alt="Juan Bello 947">
                 </div>
                 
-                <div class="badge-estado"><span class="punto"></span> Visto hace una hora • Online</div>
+                <div class="badge-estado"><span class="punto" aria-hidden="true"></span> Portal oficial</div>
                 
                 <h1 class="hero-titulo">JUAN BELLO <span>947</span></h1>
                 
@@ -529,7 +533,7 @@
         <div class="footer-logo-avatar">
             <img src="logo.png.jpg" alt="Juan Bello 947">
         </div>
-        <p>&copy; 2026 <span style="color: #fff; font-weight: 700;">JUAN BELLO 947</span>. Todos los derechos reservados.</p>
+        <p>&copy; <span id="current-year">2026</span> <span style="color: #fff; font-weight: 700;">JUAN BELLO 947</span>. Todos los derechos reservados.</p>
         <p style="font-size: 13px; color: #888; margin-top: 5px;">Creative designer and model. Transforming ideas into images that connect.</p>
         <p style="font-size: 0.8rem; color: rgba(255,255,255,0.2); margin-top: 10px;">Esta Web Esta Verificada Con Los Terminos.</p>
     </footer>
@@ -542,6 +546,8 @@
       formspree('initForm', { formElement: '#formspree-leads', formId: 'moeqoqwr' });
     </script>
     <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+
+    <script>document.getElementById("current-year").textContent = new Date().getFullYear();</script>
 
     <!-- SCRIPTS INTERACTIVOS -->
     <script>
