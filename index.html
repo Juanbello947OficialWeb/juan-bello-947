@@ -15,14 +15,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Google tag (gtag.js) - Google Analytics 4 -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LDD6TT8MP5"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-LDD6TT8MP5');
-    </script>
+    <!-- Google Analytics se carga desde consent.js únicamente tras aceptar analítica. -->
     <title>JUAN BELLO 947 | Portal Oficial & Comunidad</title>
     <!-- ============ SEO / GOOGLE ============ -->
     <meta name="description" content="Portal oficial de Juan Bello 947. Encuentra sus redes sociales, proyectos, blog personal y directorio de canales y comunidades de Telegram.">
@@ -519,11 +512,17 @@
         </div>
         <p>&copy; <span id="current-year">2026</span> <span style="color: #fff; font-weight: 700;">JUAN BELLO 947</span>. Todos los derechos reservados.</p>
         <p style="font-size: 13px; color: #888; margin-top: 5px;">Creative designer and model. Transforming ideas into images that connect.</p>
-        <p style="font-size: 0.8rem; color: rgba(255,255,255,0.2); margin-top: 10px;">Esta Web Esta Verificada Con Los Terminos.</p>
+        <nav class="legal-footer-links" aria-label="Información legal" style="display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:14px;font-size:12px;">
+            <a href="/aviso-legal.html">Aviso legal</a>
+            <a href="/privacidad.html">Privacidad</a>
+            <a href="/cookies.html">Cookies</a>
+            <a href="/condiciones.html">Condiciones de uso</a>
+        </nav>
     </footer>
 
     <a href="https://t.me/Juanbell947" target="_blank" rel="noopener noreferrer" class="telegram-flotante"><i class="fab fa-telegram-plane"></i></a>
 
+    <script src="/consent.js" defer></script>
     <script>document.getElementById("current-year").textContent = new Date().getFullYear();</script>
 
     <!-- SCRIPTS INTERACTIVOS -->
