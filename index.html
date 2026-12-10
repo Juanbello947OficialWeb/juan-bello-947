@@ -60,31 +60,35 @@
     }
     </script>
 
-    <!-- ============ ONESIGNAL PUSH NOTIFICATIONS ============ -->
-    <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+    <!-- OneSignal se inicializa solo si el visitante habilita notificaciones opcionales. -->
     <script>
-      window.OneSignalDeferred = window.OneSignalDeferred || [];
-      OneSignalDeferred.push(async function(OneSignal) {
-        await OneSignal.init({
-          appId: "26e80783-214b-4be1-9c3d-a932c01aaedf",
-          safari_web_id: "web.onesignal.auto.147da6f8-95e8-4f3e-9e77-8dc52e1c58f0",
-          allowLocalhostAsSecureOrigin: false,
-          notifyButton: {
-            enable: true,
-            size: "medium",
-            position: "bottom-left",
-            showCredit: false,
-            text: {
-              "tip.state.unsubscribed": "Activa las notificaciones para no perder las novedades",
-              "tip.state.subscribed": "Notificaciones activadas",
-              "message.action.subscribed": "Gracias por suscribirte. Estás enterado de todas las novedades",
-              "dialog.main.title": "No pierdas acceso a las novedades de Juan Bello 947",
-              "dialog.main.button.subscribe": "ACTIVAR",
-              "dialog.main.button.unsubscribe": "Desactivar"
+      window.iniciarOneSignal = function () {
+        if (window.__jb947OneSignalStarted) return;
+        window.__jb947OneSignalStarted = true;
+        window.OneSignalDeferred = window.OneSignalDeferred || [];
+        const sdk = document.createElement("script");
+        sdk.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";
+        sdk.defer = true;
+        document.head.appendChild(sdk);
+        window.OneSignalDeferred.push(async function(OneSignal) {
+          await OneSignal.init({
+            appId: "26e80783-214b-4be1-9c3d-a932c01aaedf",
+            safari_web_id: "web.onesignal.auto.147da6f8-95e8-4f3e-9e77-8dc52e1c58f0",
+            allowLocalhostAsSecureOrigin: false,
+            notifyButton: {
+              enable: true, size: "medium", position: "bottom-left", showCredit: false,
+              text: {
+                "tip.state.unsubscribed": "Activa las notificaciones para no perder las novedades",
+                "tip.state.subscribed": "Notificaciones activadas",
+                "message.action.subscribed": "Gracias por suscribirte. Estás enterado de todas las novedades",
+                "dialog.main.title": "No pierdas acceso a las novedades de Juan Bello 947",
+                "dialog.main.button.subscribe": "ACTIVAR",
+                "dialog.main.button.unsubscribe": "Desactivar"
+              }
             }
-          }
+          });
         });
-      });
+      };
     </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -514,12 +518,42 @@
         <p>&copy; <span id="current-year">2026</span> <span style="color: #fff; font-weight: 700;">JUAN BELLO 947</span>. Todos los derechos reservados.</p>
         <p style="font-size: 13px; color: #888; margin-top: 5px;">Creative designer and model. Transforming ideas into images that connect.</p>
         <nav class="legal-footer-links" aria-label="Información legal" style="display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:14px;font-size:12px;">
-            <a href="/aviso-legal.html">Aviso legal</a>
-            <a href="/privacidad.html">Privacidad</a>
-            <a href="/cookies.html">Cookies</a>
-            <a href="/condiciones.html">Condiciones de uso</a>
+            <a href="#legal" onclick="openLegalModal('aviso');return false;">Aviso legal</a>
+            <a href="#legal" onclick="openLegalModal('privacidad');return false;">Privacidad</a>
+            <a href="#legal" onclick="openLegalModal('cookies');return false;">Cookies</a>
+            <a href="#legal" onclick="openLegalModal('condiciones');return false;">Condiciones</a>
         </nav>
     </footer>
+
+    <section id="cookie-banner" class="cookie-panel" role="dialog" aria-label="Preferencias de privacidad" aria-live="polite" hidden>
+      <strong>Tu privacidad importa</strong>
+      <p>Las tecnologías necesarias mantienen el portal. La analítica y las notificaciones opcionales solo se activan si las autorizas.</p>
+      <div class="actions">
+        <button type="button" class="primary" onclick="guardarConsentimiento(true,true)">Aceptar todas</button>
+        <button type="button" onclick="guardarConsentimiento(false,false)">Rechazar todas</button>
+        <button type="button" onclick="mostrarConfigCookies()">Configurar</button>
+      </div>
+      <div id="cookie-settings" hidden>
+        <label><input type="checkbox" checked disabled> Necesarias (siempre activas)</label>
+        <label><input id="consent-analytics" type="checkbox"> Analítica (Google Analytics)</label>
+        <label><input id="consent-push" type="checkbox"> Notificaciones (OneSignal)</label>
+        <div class="actions"><button type="button" class="primary" onclick="guardarConsentimientoDesdeConfig()">Guardar selección</button></div>
+      </div>
+    </section>
+    <button id="cookie-preferences" class="cookie-preferences" type="button" onclick="mostrarConfigCookies()">Configurar privacidad</button>
+    <div id="legal-modal" class="legal-overlay" role="dialog" aria-modal="true" aria-labelledby="legal-title" hidden>
+      <div class="legal-dialog">
+        <button type="button" class="legal-close" onclick="closeLegalModal()" aria-label="Cerrar">×</button>
+        <h2 id="legal-title">Información legal</h2>
+        <nav class="legal-tabs" aria-label="Secciones legales">
+          <button type="button" onclick="openLegalModal('aviso')">Aviso legal</button>
+          <button type="button" onclick="openLegalModal('privacidad')">Privacidad</button>
+          <button type="button" onclick="openLegalModal('cookies')">Cookies</button>
+          <button type="button" onclick="openLegalModal('condiciones')">Condiciones</button>
+        </nav>
+        <div id="legal-content"></div>
+      </div>
+    </div>
 
     <a href="https://t.me/Juanbell947" target="_blank" rel="noopener noreferrer" class="telegram-flotante"><i class="fab fa-telegram-plane"></i></a>
 
